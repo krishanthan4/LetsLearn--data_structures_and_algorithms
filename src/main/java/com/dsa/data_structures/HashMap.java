@@ -29,7 +29,7 @@ public class HashMap<K, V> {
     @SuppressWarnings("unchecked")
     public HashMap() {
         // TODO: Initialize the hash map
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
     
     /**
@@ -39,7 +39,7 @@ public class HashMap<K, V> {
      */
     public void put(K key, V value) {
         // TODO: Implement put with collision handling
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
     
     /**
@@ -49,7 +49,7 @@ public class HashMap<K, V> {
      */
     public V get(K key) {
         // TODO: Implement get
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
     
     /**
@@ -59,7 +59,7 @@ public class HashMap<K, V> {
      */
     public V remove(K key) {
         // TODO: Implement remove
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
     
     /**
@@ -69,7 +69,7 @@ public class HashMap<K, V> {
      */
     public boolean containsKey(K key) {
         // TODO: Implement containsKey
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
     
     /**
@@ -95,7 +95,7 @@ public class HashMap<K, V> {
      */
     private int hash(K key) {
         // TODO: Implement hash function
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
     
     /**
@@ -104,6 +104,6 @@ public class HashMap<K, V> {
     @SuppressWarnings("unchecked")
     private void resize() {
         // TODO: Implement resize with rehashing
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
 }

@@ -20,7 +20,7 @@ public class TopologicalSort {
      */
     public List<Integer> topologicalSortDFS(Map<Integer, List<Integer>> graph, int numVertices) {
         // TODO: Implement topological sort using DFS
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
     
     /**
@@ -31,7 +31,7 @@ public class TopologicalSort {
      */
     public List<Integer> topologicalSortBFS(Map<Integer, List<Integer>> graph, int numVertices) {
         // TODO: Implement Kahn's algorithm using in-degree and queue
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
     
     /**
@@ -42,6 +42,6 @@ public class TopologicalSort {
      */
     public boolean hasCycle(Map<Integer, List<Integer>> graph, int numVertices) {
         // TODO: Implement cycle detection
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
 }

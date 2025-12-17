@@ -18,7 +18,7 @@ public class LongestCommonSubsequence {
      */
     public int lcs(String text1, String text2) {
         // TODO: Implement LCS using DP
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
     
     /**
@@ -29,6 +29,6 @@ public class LongestCommonSubsequence {
      */
     public String lcsString(String text1, String text2) {
         // TODO: Implement LCS with string reconstruction
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
 }

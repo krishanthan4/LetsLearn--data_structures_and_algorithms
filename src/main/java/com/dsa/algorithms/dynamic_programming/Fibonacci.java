@@ -17,7 +17,7 @@ public class Fibonacci {
      */
     public long fibonacciMemoization(int n) {
         // TODO: Implement memoization approach
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
     
     /**
@@ -27,7 +27,7 @@ public class Fibonacci {
      */
     public long fibonacciTabulation(int n) {
         // TODO: Implement tabulation approach
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
     
     /**
@@ -37,6 +37,6 @@ public class Fibonacci {
      */
     public long fibonacciOptimized(int n) {
         // TODO: Implement space-optimized approach
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
 }

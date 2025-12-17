@@ -34,7 +34,7 @@ public class Trie {
      */
     public void insert(String word) {
         // TODO: Implement insert method
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
     
     /**
@@ -44,7 +44,7 @@ public class Trie {
      */
     public boolean search(String word) {
         // TODO: Implement search method
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
     
     /**
@@ -54,7 +54,7 @@ public class Trie {
      */
     public boolean startsWith(String prefix) {
         // TODO: Implement startsWith method
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
     
     /**
@@ -63,7 +63,7 @@ public class Trie {
      */
     public void delete(String word) {
         // TODO: Implement delete method
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
     
     /**
@@ -73,6 +73,6 @@ public class Trie {
      */
     public List<String> wordsWithPrefix(String prefix) {
         // TODO: Implement wordsWithPrefix method
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
 }

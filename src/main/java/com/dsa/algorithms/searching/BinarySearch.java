@@ -18,7 +18,7 @@ public class BinarySearch {
      */
     public int searchIterative(int[] arr, int target) {
         // TODO: Implement iterative binary search
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
     
     /**
@@ -34,6 +34,6 @@ public class BinarySearch {
     
     private int searchRecursive(int[] arr, int target, int left, int right) {
         // TODO: Implement the recursive helper method
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
 }

@@ -20,7 +20,6 @@ When adding new content, please include:
    - Method signatures with clear names
    - JavaDoc comments explaining parameters and return values
    - TODO markers where implementation is needed
-   - Throw `UnsupportedOperationException` for unimplemented methods
    - Include complexity analysis in class-level JavaDoc
 
 2. **Comprehensive Tests** (`src/test/java/...`)
@@ -64,7 +63,7 @@ public class AlgorithmName {
      */
     public ReturnType methodName(ParamType param) {
         // TODO: Implement this method
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
 }
 ```

@@ -15,7 +15,7 @@ public class ArrayList<T> {
     
     public ArrayList() {
         // TODO: Initialize the array list
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
     
     /**
@@ -24,7 +24,7 @@ public class ArrayList<T> {
      */
     public void add(T element) {
         // TODO: Implement add method with dynamic resizing
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
     
     /**
@@ -35,7 +35,7 @@ public class ArrayList<T> {
     @SuppressWarnings("unchecked")
     public T get(int index) {
         // TODO: Implement get method with bounds checking
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
     
     /**
@@ -46,7 +46,7 @@ public class ArrayList<T> {
     @SuppressWarnings("unchecked")
     public T remove(int index) {
         // TODO: Implement remove method
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
     
     /**
@@ -67,6 +67,6 @@ public class ArrayList<T> {
     
     private void resize() {
         // TODO: Implement resize method to double capacity
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
 }

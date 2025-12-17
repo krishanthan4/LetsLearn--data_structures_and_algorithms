@@ -23,7 +23,7 @@ public class MinHeap {
      */
     public void insert(int val) {
         // TODO: Implement insert with heapify up
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
     
     /**
@@ -32,7 +32,7 @@ public class MinHeap {
      */
     public int extractMin() {
         // TODO: Implement extractMin with heapify down
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
     
     /**
@@ -41,7 +41,7 @@ public class MinHeap {
      */
     public int peek() {
         // TODO: Implement peek
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
     
     /**
@@ -62,12 +62,12 @@ public class MinHeap {
     
     private void heapifyUp(int index) {
         // TODO: Implement heapify up
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
     
     private void heapifyDown(int index) {
         // TODO: Implement heapify down
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
     
     private int parent(int index) {

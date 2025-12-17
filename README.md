@@ -127,7 +127,7 @@ Open the corresponding Java file and implement the methods marked with `TODO`:
 ```java
 public int search(int[] arr, int target) {
     // TODO: Implement linear search
-    throw new UnsupportedOperationException("Not implemented yet");
+    
 }
 ```
 

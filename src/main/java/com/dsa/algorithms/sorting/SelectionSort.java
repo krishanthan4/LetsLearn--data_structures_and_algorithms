@@ -16,6 +16,6 @@ public class SelectionSort {
      */
     public void sort(int[] arr) {
         // TODO: Implement selection sort
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
 }

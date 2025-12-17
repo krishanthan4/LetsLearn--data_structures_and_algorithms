@@ -20,7 +20,7 @@ public class Depth_First_Search {
      */
     public List<Integer> dfs(Map<Integer, List<Integer>> graph, int start) {
         // TODO: Implement iterative DFS using a stack
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
     
     /**
@@ -40,6 +40,6 @@ public class Depth_First_Search {
     private void dfsRecursiveHelper(Map<Integer, List<Integer>> graph, int node, 
                                       Set<Integer> visited, List<Integer> result) {
         // TODO: Implement the recursive helper method
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
 }

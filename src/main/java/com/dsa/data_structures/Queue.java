@@ -19,7 +19,7 @@ public class Queue<T> {
     
     public Queue() {
         // TODO: Initialize the queue
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
     
     /**
@@ -28,7 +28,7 @@ public class Queue<T> {
      */
     public void enqueue(T element) {
         // TODO: Implement enqueue method with circular array
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
     
     /**
@@ -39,7 +39,7 @@ public class Queue<T> {
     @SuppressWarnings("unchecked")
     public T dequeue() {
         // TODO: Implement dequeue method
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
     
     /**
@@ -50,7 +50,7 @@ public class Queue<T> {
     @SuppressWarnings("unchecked")
     public T peek() {
         // TODO: Implement peek method
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
     
     /**

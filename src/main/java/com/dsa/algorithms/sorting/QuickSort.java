@@ -22,11 +22,11 @@ public class QuickSort {
     
     private void quickSort(int[] arr, int low, int high) {
         // TODO: Implement the recursive quick sort method
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
     
     private int partition(int[] arr, int low, int high) {
         // TODO: Implement the partition method
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
 }

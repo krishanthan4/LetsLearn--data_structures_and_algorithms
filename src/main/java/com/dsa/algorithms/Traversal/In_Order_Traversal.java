@@ -29,7 +29,7 @@ public class In_Order_Traversal {
      */
     public List<Integer> inorderRecursive(TreeNode root) {
         // TODO: Implement recursive in-order traversal
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
     
     /**
@@ -39,6 +39,6 @@ public class In_Order_Traversal {
      */
     public List<Integer> inorderIterative(TreeNode root) {
         // TODO: Implement iterative in-order traversal using a stack
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
 }

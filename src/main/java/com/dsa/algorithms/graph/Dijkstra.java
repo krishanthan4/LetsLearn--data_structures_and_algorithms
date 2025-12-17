@@ -21,7 +21,7 @@ public class Dijkstra {
      */
     public Map<Integer, Integer> shortestPath(Graph graph, int source) {
         // TODO: Implement Dijkstra's algorithm using a priority queue
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
     
     /**
@@ -33,6 +33,6 @@ public class Dijkstra {
      */
     public List<Integer> getPath(Graph graph, int source, int destination) {
         // TODO: Implement path reconstruction
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
 }

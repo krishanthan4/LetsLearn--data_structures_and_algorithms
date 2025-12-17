@@ -29,7 +29,7 @@ public class Post_Order_Traversal {
      */
     public List<Integer> postorderRecursive(TreeNode root) {
         // TODO: Implement recursive post-order traversal
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
     
     /**
@@ -39,6 +39,6 @@ public class Post_Order_Traversal {
      */
     public List<Integer> postorderIterative(TreeNode root) {
         // TODO: Implement iterative post-order traversal using a stack
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
 }

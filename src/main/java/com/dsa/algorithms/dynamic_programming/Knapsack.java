@@ -19,7 +19,7 @@ public class Knapsack {
      */
     public int knapsack(int[] weights, int[] values, int capacity) {
         // TODO: Implement 0/1 knapsack using DP
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
     
     /**
@@ -31,6 +31,6 @@ public class Knapsack {
      */
     public int[] knapsackWithItems(int[] weights, int[] values, int capacity) {
         // TODO: Implement knapsack with item reconstruction
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
 }

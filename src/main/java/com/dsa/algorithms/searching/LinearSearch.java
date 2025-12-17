@@ -18,7 +18,7 @@ public class LinearSearch {
      */
     public int search(int[] arr, int target) {
         // TODO: Implement linear search
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
     
     /**
@@ -29,6 +29,6 @@ public class LinearSearch {
      */
     public int search(String[] arr, String target) {
         // TODO: Implement linear search for strings
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
 }

@@ -29,7 +29,7 @@ public class Pre_Order_Traversal {
      */
     public List<Integer> preorderRecursive(TreeNode root) {
         // TODO: Implement recursive pre-order traversal
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
     
     /**
@@ -39,6 +39,6 @@ public class Pre_Order_Traversal {
      */
     public List<Integer> preorderIterative(TreeNode root) {
         // TODO: Implement iterative pre-order traversal using a stack
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
 }

@@ -34,7 +34,7 @@ public class Tree {
      */
     public void insert(int val) {
         // TODO: Implement insert method
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
     
     /**
@@ -44,7 +44,7 @@ public class Tree {
      */
     public boolean search(int val) {
         // TODO: Implement search method
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
     
     /**
@@ -53,7 +53,7 @@ public class Tree {
      */
     public void delete(int val) {
         // TODO: Implement delete method
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
     
     /**
@@ -62,7 +62,7 @@ public class Tree {
      */
     public int findMin() {
         // TODO: Implement findMin method
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
     
     /**
@@ -71,7 +71,7 @@ public class Tree {
      */
     public int findMax() {
         // TODO: Implement findMax method
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
     
     /**
@@ -80,7 +80,7 @@ public class Tree {
      */
     public List<Integer> inorderTraversal() {
         // TODO: Implement inorder traversal
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
     
     public TreeNode getRoot() {

@@ -22,11 +22,11 @@ public class MergeSort {
     
     private void mergeSort(int[] arr, int left, int right) {
         // TODO: Implement the recursive merge sort method
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
     
     private void merge(int[] arr, int left, int mid, int right) {
         // TODO: Implement the merge method
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
 }

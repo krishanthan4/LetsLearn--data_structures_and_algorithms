@@ -17,7 +17,7 @@ public class Stack<T> {
     
     public Stack() {
         // TODO: Initialize the stack
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
     
     /**
@@ -26,7 +26,7 @@ public class Stack<T> {
      */
     public void push(T element) {
         // TODO: Implement push method with dynamic resizing
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
     
     /**
@@ -37,7 +37,7 @@ public class Stack<T> {
     @SuppressWarnings("unchecked")
     public T pop() {
         // TODO: Implement pop method
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
     
     /**
@@ -48,7 +48,7 @@ public class Stack<T> {
     @SuppressWarnings("unchecked")
     public T peek() {
         // TODO: Implement peek method
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
     
     /**
@@ -57,7 +57,7 @@ public class Stack<T> {
      */
     public boolean isEmpty() {
         // TODO: Implement isEmpty method
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
     
     /**
@@ -66,6 +66,6 @@ public class Stack<T> {
      */
     public int size() {
         // TODO: Implement size method
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
 }

@@ -16,7 +16,7 @@ public class BubbleSort {
      */
     public void sort(int[] arr) {
         // TODO: Implement bubble sort
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
     
     /**
@@ -25,6 +25,6 @@ public class BubbleSort {
      */
     public void sortOptimized(int[] arr) {
         // TODO: Implement optimized bubble sort
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
 }

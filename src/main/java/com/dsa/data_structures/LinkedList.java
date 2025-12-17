@@ -34,7 +34,7 @@ public class LinkedList<T> {
      */
     public void addFirst(T data) {
         // TODO: Implement addFirst method
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
     
     /**
@@ -43,7 +43,7 @@ public class LinkedList<T> {
      */
     public void addLast(T data) {
         // TODO: Implement addLast method
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
     
     /**
@@ -52,7 +52,7 @@ public class LinkedList<T> {
      */
     public T removeFirst() {
         // TODO: Implement removeFirst method
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
     
     /**
@@ -62,7 +62,7 @@ public class LinkedList<T> {
      */
     public T get(int index) {
         // TODO: Implement get method
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
     
     /**
@@ -86,6 +86,6 @@ public class LinkedList<T> {
      */
     public void reverse() {
         // TODO: Implement reverse method
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
 }

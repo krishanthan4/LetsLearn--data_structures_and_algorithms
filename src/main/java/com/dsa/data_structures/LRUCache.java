@@ -31,7 +31,7 @@ public class LRUCache {
     
     public LRUCache(int capacity) {
         // TODO: Initialize the LRU cache
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
     
     /**
@@ -41,7 +41,7 @@ public class LRUCache {
      */
     public int get(int key) {
         // TODO: Implement get (move accessed node to front)
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
     
     /**
@@ -51,7 +51,7 @@ public class LRUCache {
      */
     public void put(int key, int value) {
         // TODO: Implement put (evict LRU if capacity exceeded)
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
     
     /**
@@ -60,7 +60,7 @@ public class LRUCache {
      */
     private void removeNode(Node node) {
         // TODO: Implement removeNode
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
     
     /**
@@ -69,7 +69,7 @@ public class LRUCache {
      */
     private void addToFront(Node node) {
         // TODO: Implement addToFront
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
     
     /**

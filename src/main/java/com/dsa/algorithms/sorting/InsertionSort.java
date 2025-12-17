@@ -16,6 +16,6 @@ public class InsertionSort {
      */
     public void sort(int[] arr) {
         // TODO: Implement insertion sort
-        throw new UnsupportedOperationException("Not implemented yet");
+        
     }
 }
